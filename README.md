@@ -4,7 +4,7 @@ A small, secure web app for a church prayer team. It reads weekly prayer request
 
 **Status: working prototype, demo mode only.** It runs entirely against a *simulated* Planning Center with invented people and requests. The real Planning Center connection is not built yet (it needs the church's approval and credentials). **No real church data is in this repository, and none should ever be committed.**
 
-License: to be chosen before the repository is made public.
+License: MIT
 
 ## What it does
 
