@@ -4,7 +4,7 @@ This project handles sensitive information (prayer requests and contact details)
 
 ## Reporting a problem
 
-Please do not open a public issue for a security problem. se GitHub's private vulnerability reporting: open the repository's **Security** tab and choose **Report a vulnerability**. That reaches the maintainer privately.
+Please do not open a public issue for a security problem. Use GitHub's private vulnerability reporting: open the repository's **Security** tab and choose **Report a vulnerability**. That reaches the maintainer privately. Include what you found and how to reproduce it, using fake data only.
 
 ## What this prototype already does
 
