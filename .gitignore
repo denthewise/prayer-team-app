@@ -1,0 +1,28 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# secrets and local config: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# local databases and backups (they may hold real church data)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+backups/
+
+# exports from any source system (Google Sheets, Planning Center, ...)
+*.csv
+*.xlsx
+!test/fixtures/*.csv
+
+# misc
+.DS_Store
+*.log
